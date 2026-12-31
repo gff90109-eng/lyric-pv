@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+contourpy>=1.2
+wgpu>=0.31,<0.34
+pillow>=10
+opencv-python-headless>=4.9
+imageio-ffmpeg>=0.5

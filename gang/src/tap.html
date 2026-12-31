@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>敲字</title><meta name="viewport" content="width=device-width">
+<style>body{margin:0;font:18px/1.6 -apple-system,"Microsoft YaHei",sans-serif;background:#f4efe2;color:#111}header{position:sticky;top:0;background:#e3120b;color:#fff;padding:14px 20px}audio{width:100%;margin-top:8px}button{font:inherit;padding:4px 14px;margin-right:8px;border:0;background:#111;color:#fff;cursor:pointer}main{padding:10px 20px 60vh}.l{padding:6px 8px;cursor:pointer}.l.on{background:#ffd800}.c{display:inline-block;padding:0 6px;font-size:30px;font-weight:700}.c.ok{color:#e3120b}.c.now{outline:3px solid #111}.c.hot{background:#111;color:#fff}small{opacity:.85}</style>
+<header>每唱一个字敲一下 <b>空格</b>。点哪一行就从哪一行重敲；退格键退回一个字；敲字时可以放慢。
+<div style="margin-top:8px"><button id="play">从这一行放</button><button id="hear">听听准不准</button>速度 <select id="sp"><option>1</option><option>0.75</option><option>0.6</option><option>0.5</option></select> <button id="save">存成 字的时间.lrc</button><small id="m"></small></div><audio id="a" src="song.wav" controls></audio></header><main id="s"></main>
+<script>
+const L=/*LINES*/[];const A=document.getElementById('a'),S=document.getElementById('s'),M=document.getElementById('m');let i=0,j=0,mode='';
+const done=L.map(l=>l.c.map(()=>false));
+function draw(){S.innerHTML='';L.forEach((l,a)=>{const d=document.createElement('div');d.className='l'+(a==i?' on':'');d.onclick=()=>{i=a;j=0;draw()};l.c.forEach((c,b)=>{const e=document.createElement('span');e.className='c'+(done[a][b]?' ok':'')+(a==i&&b==j?' now':'');e.textContent=c;e.dataset.t=l.t[b];d.appendChild(e)});S.appendChild(d)});const o=S.children[i];if(o)o.scrollIntoView({block:'center',behavior:'smooth'})}
+function start(){mode='tap';A.playbackRate=+sp.value;const prev=i>0?L[i-1].t[L[i-1].t.length-1]:0;A.currentTime=Math.max(0,Math.min(L[i].t[0]-2,L[i].t[0]),prev-1>0&&prev<L[i].t[0]?Math.min(prev,L[i].t[0]-1):0);j=0;draw();A.play();document.activeElement.blur()}
+play.onclick=start;hear.onclick=()=>{mode='hear';A.playbackRate=1;A.currentTime=Math.max(0,L[i].t[0]-1);A.play()};
+addEventListener('keydown',e=>{if(e.code=='Space'){e.preventDefault();if(mode!='tap'||A.paused){start();return}if(i<L.length){L[i].t[j]=Math.max(0,A.currentTime-.06*A.playbackRate);done[i][j]=true;j++;if(j>=L[i].c.length){i++;j=0}draw()}}if(e.code=='Backspace'){e.preventDefault();if(j>0)j--;else if(i>0){i--;j=L[i].c.length-1}draw()}});
+setInterval(()=>{if(mode=='hear')document.querySelectorAll('.c').forEach(e=>e.classList.toggle('hot',A.currentTime>=+e.dataset.t&&A.currentTime<+e.dataset.t+.18))},16);
+const f=t=>{const m=Math.floor(t/60);return String(m).padStart(2,'0')+':'+(t-m*60).toFixed(3).padStart(6,'0')};
+save.onclick=()=>{const o=L.map(l=>'['+f(l.t[0])+']'+l.c.map((c,k)=>'<'+f(l.t[k])+'>'+c).join('')).join('\n')+'\n';const u=document.createElement('a');u.href=URL.createObjectURL(new Blob([o],{type:'text/plain'}));u.download='字的时间.lrc';u.click();M.textContent=' 存在下载文件夹里了'};draw();
+</script></html>

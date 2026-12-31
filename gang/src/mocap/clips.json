@@ -1,0 +1,1453 @@
+[
+  {
+    "name": "stand_calm_1",
+    "kind": "stand",
+    "loop": true,
+    "seconds": 2.183333333333333,
+    "speed": 0.0013227592241767975,
+    "source": "111_28",
+    "description": "双臂自然下垂，安静站立",
+    "events": {},
+    "source_frames_60": [
+      9,
+      140
+    ]
+  },
+  {
+    "name": "stand_shift_1",
+    "kind": "stand",
+    "loop": true,
+    "seconds": 4.783333333333333,
+    "speed": -0.003993151084804255,
+    "source": "111_28",
+    "description": "重心偏向一侧，短暂叉腰后放松",
+    "events": {},
+    "source_frames_60": [
+      182,
+      469
+    ]
+  },
+  {
+    "name": "ready_jump_1",
+    "kind": "ready",
+    "loop": false,
+    "seconds": 2.35,
+    "speed": 0.015065548915083427,
+    "source": "13_11",
+    "description": "双臂后引，屈膝蓄力并定住",
+    "events": {
+      "crouch": 1.1,
+      "hold_until": 2.35
+    },
+    "source_frames_60": [
+      40,
+      106
+    ],
+    "hold_frames": 75
+  },
+  {
+    "name": "ready_jump_2",
+    "kind": "ready",
+    "loop": false,
+    "seconds": 1.9333333333333333,
+    "speed": -0.01943721261597414,
+    "source": "83_42",
+    "description": "弯腰压低重心，双臂向后展开并定住",
+    "events": {
+      "crouch": 0.8333333333333334,
+      "hold_until": 1.9333333333333333
+    },
+    "source_frames_60": [
+      98,
+      148
+    ],
+    "hold_frames": 66
+  },
+  {
+    "name": "ready_low_1",
+    "kind": "ready",
+    "loop": false,
+    "seconds": 3.0166666666666666,
+    "speed": 0.0015896436134834253,
+    "source": "140_06",
+    "description": "两脚分开，俯身半蹲待发",
+    "events": {
+      "crouch": 1.6166666666666667,
+      "hold_until": 3.0166666666666666
+    },
+    "source_frames_60": [
+      86,
+      183
+    ],
+    "hold_frames": 84
+  },
+  {
+    "name": "jump_fwd_1",
+    "kind": "jump",
+    "loop": false,
+    "seconds": 2.6333333333333333,
+    "speed": 0.32285578979368723,
+    "source": "13_11",
+    "description": "摆臂向前跳，双脚落地缓冲",
+    "events": {
+      "crouch": 1.1166666666666667,
+      "takeoff": 1.3166666666666667,
+      "apex": 1.5166666666666666,
+      "landing": 1.75
+    },
+    "source_frames_60": [
+      40,
+      198
+    ]
+  },
+  {
+    "name": "jump_fwd_2",
+    "kind": "jump",
+    "loop": false,
+    "seconds": 2.533333333333333,
+    "speed": 0.30581094379643875,
+    "source": "83_42",
+    "description": "前倾摆臂，立定跳远",
+    "events": {
+      "crouch": 0.9166666666666666,
+      "takeoff": 1.1166666666666667,
+      "apex": 1.3,
+      "landing": 1.5
+    },
+    "source_frames_60": [
+      95,
+      247
+    ]
+  },
+  {
+    "name": "jump_up_1",
+    "kind": "jump",
+    "loop": false,
+    "seconds": 2.65,
+    "speed": -0.028064227972575632,
+    "source": "16_03",
+    "description": "深屈膝后用力向上跳",
+    "events": {
+      "crouch": 0.8833333333333333,
+      "takeoff": 1.1166666666666667,
+      "apex": 1.3833333333333333,
+      "landing": 1.6833333333333333
+    },
+    "source_frames_60": [
+      24,
+      183
+    ]
+  },
+  {
+    "name": "jump_up_2",
+    "kind": "jump",
+    "loop": false,
+    "seconds": 2.0,
+    "speed": -0.019380178805970594,
+    "source": "16_01",
+    "description": "短促的原地纵跳",
+    "events": {
+      "crouch": 0.65,
+      "takeoff": 0.8666666666666667,
+      "apex": 1.05,
+      "landing": 1.25
+    },
+    "source_frames_60": [
+      12,
+      132
+    ]
+  },
+  {
+    "name": "hop_double_1",
+    "kind": "hop",
+    "loop": true,
+    "seconds": 1.5,
+    "speed": 0.02366163256606521,
+    "source": "49_02",
+    "description": "双脚连续弹跳两次",
+    "events": {
+      "crouch": 0.25,
+      "takeoff": 0.43333333333333335,
+      "apex": 0.6166666666666667,
+      "landing": 0.8333333333333334
+    },
+    "source_frames_60": [
+      107,
+      197
+    ]
+  },
+  {
+    "name": "hop_single_1",
+    "kind": "hop",
+    "loop": true,
+    "seconds": 1.5166666666666666,
+    "speed": 0.012028675262241443,
+    "source": "49_02",
+    "description": "提膝单脚连续跳三次",
+    "events": {
+      "crouch": 0.26666666666666666,
+      "takeoff": 0.38333333333333336,
+      "apex": 0.5166666666666667,
+      "landing": 0.65
+    },
+    "source_frames_60": [
+      616,
+      707
+    ]
+  },
+  {
+    "name": "run_1",
+    "kind": "run",
+    "loop": true,
+    "seconds": 0.7333333333333333,
+    "speed": 2.416769937949956,
+    "source": "09_01",
+    "description": "匀速跑步，左右各一步",
+    "events": {},
+    "source_frames_60": [
+      5,
+      49
+    ]
+  },
+  {
+    "name": "run_sprint_1",
+    "kind": "run",
+    "loop": true,
+    "seconds": 0.35,
+    "speed": 4.643364257426666,
+    "source": "143_01",
+    "description": "高速冲刺，快速交换支撑腿",
+    "events": {},
+    "source_frames_60": [
+      13,
+      34
+    ]
+  },
+  {
+    "name": "run_start_1",
+    "kind": "run",
+    "loop": false,
+    "seconds": 1.9333333333333333,
+    "speed": 1.4412745203114594,
+    "source": "127_03",
+    "description": "由站立前倾起跑加速",
+    "events": {},
+    "source_frames_60": [
+      49,
+      165
+    ]
+  },
+  {
+    "name": "leap_run_1",
+    "kind": "leap",
+    "loop": false,
+    "seconds": 1.8,
+    "speed": 1.8254997452301682,
+    "source": "127_25",
+    "description": "助跑跨越障碍，收腿后继续跑",
+    "events": {
+      "crouch": 0.35,
+      "takeoff": 0.5,
+      "apex": 0.7666666666666667,
+      "landing": 1.0833333333333333
+    },
+    "source_frames_60": [
+      2,
+      110
+    ]
+  },
+  {
+    "name": "walk_normal_1",
+    "kind": "walk",
+    "loop": true,
+    "seconds": 2.5166666666666666,
+    "speed": 0.6493275284263786,
+    "source": "91_29",
+    "description": "自然摆臂行走",
+    "events": {},
+    "source_frames_60": [
+      315,
+      466
+    ]
+  },
+  {
+    "name": "walk_tired_1",
+    "kind": "walk",
+    "loop": true,
+    "seconds": 3.0166666666666666,
+    "speed": 0.49696957172474227,
+    "source": "91_14",
+    "description": "垂头沉肩的疲惫慢走，原动作为沮丧步态",
+    "events": {},
+    "source_frames_60": [
+      821,
+      1002
+    ]
+  },
+  {
+    "name": "walk_drunk_1",
+    "kind": "walk",
+    "loop": true,
+    "seconds": 4.583333333333333,
+    "speed": 0.20110308283877937,
+    "source": "91_09",
+    "description": "重心摇摆，醉步踉跄",
+    "events": {},
+    "source_frames_60": [
+      1644,
+      1919
+    ]
+  },
+  {
+    "name": "march_soldier_1",
+    "kind": "march",
+    "loop": true,
+    "seconds": 1.5833333333333333,
+    "speed": 0.6522305188446098,
+    "source": "20_06",
+    "description": "双人军步中的甲，挺胸摆臂齐步走",
+    "events": {},
+    "source_frames_60": [
+      35,
+      130
+    ]
+  },
+  {
+    "name": "march_high_1",
+    "kind": "march",
+    "loop": true,
+    "seconds": 1.2333333333333334,
+    "speed": 0.7331636226416421,
+    "source": "91_19",
+    "description": "高抬腿大幅度踏步",
+    "events": {},
+    "source_frames_60": [
+      259,
+      333
+    ]
+  },
+  {
+    "name": "flip_front_1",
+    "kind": "flip",
+    "loop": false,
+    "seconds": 1.5,
+    "speed": 0.35388652687666244,
+    "source": "88_01",
+    "description": "腾空团身前翻，由后空翻倒放改编",
+    "events": {
+      "crouch": 0.7833333333333333,
+      "takeoff": 0.8166666666666667,
+      "apex": 0.9333333333333333,
+      "landing": 1.1166666666666667
+    },
+    "source_frames_60": [
+      0,
+      90
+    ],
+    "reversed": true
+  },
+  {
+    "name": "flip_back_1",
+    "kind": "flip",
+    "loop": false,
+    "seconds": 1.5,
+    "speed": -0.3418985540400061,
+    "source": "88_01",
+    "description": "原地向后腾空，收腿后落地",
+    "events": {
+      "crouch": 0.31666666666666665,
+      "takeoff": 0.38333333333333336,
+      "apex": 0.5666666666666667,
+      "landing": 0.6833333333333333
+    },
+    "source_frames_60": [
+      0,
+      90
+    ]
+  },
+  {
+    "name": "flip_cartwheel_1",
+    "kind": "flip",
+    "loop": false,
+    "seconds": 2.5,
+    "speed": 0.33600049156734857,
+    "source": "49_07",
+    "description": "分腿侧手翻，侧向位移在根轨迹中",
+    "events": {
+      "crouch": 0.9166666666666666,
+      "takeoff": 1.2,
+      "apex": 1.4166666666666667,
+      "landing": 1.6833333333333333
+    },
+    "source_frames_60": [
+      3,
+      153
+    ]
+  },
+  {
+    "name": "flip_handspring_1",
+    "kind": "flip",
+    "loop": false,
+    "seconds": 2.533333333333333,
+    "speed": 0.5567453333078874,
+    "source": "90_15",
+    "description": "举臂俯冲，双手支撑前手翻",
+    "events": {
+      "crouch": 0.9333333333333333,
+      "takeoff": 1.05,
+      "apex": 1.3666666666666667,
+      "landing": 1.6333333333333333
+    },
+    "source_frames_60": [
+      171,
+      323
+    ]
+  },
+  {
+    "name": "flip_dive_1",
+    "kind": "flip",
+    "loop": false,
+    "seconds": 2.466666666666667,
+    "speed": 1.2560154405241741,
+    "source": "127_23",
+    "description": "助跑鱼跃前滚翻后起身，落点取手撑地",
+    "events": {
+      "crouch": 0.2833333333333333,
+      "takeoff": 0.5333333333333333,
+      "apex": 0.5666666666666667,
+      "landing": 0.8
+    },
+    "source_frames_60": [
+      0,
+      148
+    ]
+  },
+  {
+    "name": "swim_free_1",
+    "kind": "swim",
+    "loop": true,
+    "seconds": 3.4833333333333334,
+    "speed": 0.0,
+    "source": "125_06",
+    "description": "自由泳，交替移臂与侧头换气",
+    "events": {},
+    "source_frames_60": [
+      1440,
+      1649
+    ]
+  },
+  {
+    "name": "swim_free_2",
+    "kind": "swim",
+    "loop": true,
+    "seconds": 2.2333333333333334,
+    "speed": 0.0,
+    "source": "126_11",
+    "description": "自由泳，长划臂打腿",
+    "events": {},
+    "source_frames_60": [
+      625,
+      759
+    ]
+  },
+  {
+    "name": "swim_breast_1",
+    "kind": "swim",
+    "loop": true,
+    "seconds": 3.35,
+    "speed": 0.0,
+    "source": "125_01",
+    "description": "蛙泳，抬头换气并向两侧蹬腿",
+    "events": {},
+    "source_frames_60": [
+      1701,
+      1902
+    ]
+  },
+  {
+    "name": "swim_breast_2",
+    "kind": "swim",
+    "loop": true,
+    "seconds": 1.6166666666666667,
+    "speed": 0.0,
+    "source": "126_04",
+    "description": "蛙泳，收膝蹬伸",
+    "events": {},
+    "source_frames_60": [
+      463,
+      560
+    ]
+  },
+  {
+    "name": "swim_fly_1",
+    "kind": "swim",
+    "loop": true,
+    "seconds": 1.4166666666666667,
+    "speed": 0.0,
+    "source": "125_05",
+    "description": "蝶泳，双臂同时前摆，躯干起伏",
+    "events": {},
+    "source_frames_60": [
+      862,
+      947
+    ]
+  },
+  {
+    "name": "swim_fly_2",
+    "kind": "swim",
+    "loop": true,
+    "seconds": 2.066666666666667,
+    "speed": 0.0,
+    "source": "126_09",
+    "description": "蝶泳，双臂展开划水",
+    "events": {},
+    "source_frames_60": [
+      527,
+      651
+    ]
+  },
+  {
+    "name": "swim_back_1",
+    "kind": "swim",
+    "loop": true,
+    "seconds": 2.533333333333333,
+    "speed": 0.0,
+    "source": "126_02",
+    "description": "仰泳，交替直臂向后划水",
+    "events": {},
+    "source_frames_60": [
+      310,
+      462
+    ]
+  },
+  {
+    "name": "swim_back_2",
+    "kind": "swim",
+    "loop": true,
+    "seconds": 3.033333333333333,
+    "speed": 0.0,
+    "source": "126_01",
+    "description": "仰泳，躯干随划臂侧转",
+    "events": {},
+    "source_frames_60": [
+      722,
+      904
+    ]
+  },
+  {
+    "name": "dance_break_1",
+    "kind": "dance",
+    "loop": false,
+    "seconds": 6.416666666666667,
+    "speed": 0.13487699928826452,
+    "source": "85_04",
+    "description": "霹雳舞，下地后用手支撑换腿",
+    "events": {},
+    "source_frames_60": [
+      219,
+      604
+    ]
+  },
+  {
+    "name": "dance_break_2",
+    "kind": "dance",
+    "loop": false,
+    "seconds": 4.766666666666667,
+    "speed": -0.017049700102707316,
+    "source": "85_08",
+    "description": "霹雳舞，旋转扫腿落地",
+    "events": {},
+    "source_frames_60": [
+      204,
+      490
+    ]
+  },
+  {
+    "name": "dance_disco_1",
+    "kind": "dance",
+    "loop": true,
+    "seconds": 1.35,
+    "speed": -0.0004106222410796381,
+    "source": "141_12",
+    "description": "迪斯科风格的扭腰舞，源自 Twist",
+    "events": {},
+    "source_frames_60": [
+      123,
+      204
+    ]
+  },
+  {
+    "name": "dance_headbang_1",
+    "kind": "dance",
+    "loop": true,
+    "seconds": 1.35,
+    "speed": -0.0004106222410796381,
+    "source": "141_12",
+    "description": "扭腰舞上叠加两次躯干前倾和甩头",
+    "events": {},
+    "source_frames_60": [
+      123,
+      204
+    ]
+  },
+  {
+    "name": "dance_modern_1",
+    "kind": "dance",
+    "loop": false,
+    "seconds": 7.6,
+    "speed": 0.29341227665676467,
+    "source": "05_07",
+    "description": "连续小跳、舒展手臂与旋转舞步",
+    "events": {},
+    "source_frames_60": [
+      95,
+      551
+    ]
+  },
+  {
+    "name": "dance_charleston_1",
+    "kind": "dance",
+    "loop": true,
+    "seconds": 1.2,
+    "speed": 0.014903516450777976,
+    "source": "93_05",
+    "description": "查尔斯顿舞，交替踢腿摆臂",
+    "events": {},
+    "source_frames_60": [
+      40,
+      112
+    ]
+  },
+  {
+    "name": "dance_jump_1",
+    "kind": "dance",
+    "loop": true,
+    "seconds": 1.1833333333333333,
+    "speed": -0.018698888756364544,
+    "source": "14_20",
+    "description": "开合跳，双手高举再放下",
+    "events": {},
+    "source_frames_60": [
+      79,
+      150
+    ]
+  },
+  {
+    "name": "dance_kick_1",
+    "kind": "dance",
+    "loop": true,
+    "seconds": 2.6333333333333333,
+    "speed": 0.021608840549521884,
+    "source": "120_06",
+    "description": "俯身甩腿、交替跳踢",
+    "events": {},
+    "source_frames_60": [
+      221,
+      379
+    ]
+  },
+  {
+    "name": "dance_clap_1",
+    "kind": "dance",
+    "loop": true,
+    "seconds": 2.0166666666666666,
+    "speed": 0.006496774106862351,
+    "source": "143_34",
+    "description": "小鸡舞，屈膝扭动后击掌",
+    "events": {},
+    "source_frames_60": [
+      174,
+      295
+    ]
+  },
+  {
+    "name": "drink_bottle_1",
+    "kind": "drink",
+    "loop": false,
+    "seconds": 4.066666666666666,
+    "speed": 0.0005400674954728592,
+    "source": "13_09",
+    "description": "举起汽水，仰头长饮后放下",
+    "events": {
+      "mouth": 1.6,
+      "mouth_end": 3.1333333333333333
+    },
+    "source_frames_60": [
+      14,
+      258
+    ]
+  },
+  {
+    "name": "drink_chug_1",
+    "kind": "drink",
+    "loop": false,
+    "seconds": 3.6666666666666665,
+    "speed": 0.007339846486948021,
+    "source": "79_33",
+    "description": "快速将饮料送至嘴边，一饮而尽",
+    "events": {
+      "mouth": 1.5833333333333333,
+      "mouth_end": 2.4833333333333334
+    },
+    "source_frames_60": [
+      60,
+      280
+    ]
+  },
+  {
+    "name": "drink_bottle_2",
+    "kind": "drink",
+    "loop": false,
+    "seconds": 3.9166666666666665,
+    "speed": -0.002368488404537103,
+    "source": "14_37",
+    "description": "举瓶仰饮后手臂放回身侧",
+    "events": {
+      "mouth": 1.0166666666666666,
+      "mouth_end": 2.75
+    },
+    "source_frames_60": [
+      4,
+      239
+    ]
+  },
+  {
+    "name": "laugh_1",
+    "kind": "laugh",
+    "loop": false,
+    "seconds": 5.416666666666667,
+    "speed": 0.0022788601207483603,
+    "source": "79_70",
+    "description": "仰头大笑，笑弯腰再起身",
+    "events": {},
+    "source_frames_60": [
+      33,
+      358
+    ]
+  },
+  {
+    "name": "laugh_2",
+    "kind": "laugh",
+    "loop": false,
+    "seconds": 6.683333333333334,
+    "speed": -0.01812804462254359,
+    "source": "14_18",
+    "description": "仰身张臂大笑，俯身捧腹",
+    "events": {},
+    "source_frames_60": [
+      282,
+      683
+    ]
+  },
+  {
+    "name": "laugh_3",
+    "kind": "laugh",
+    "loop": false,
+    "seconds": 6.266666666666667,
+    "speed": 0.020473857178194842,
+    "source": "13_14",
+    "description": "夸张地前仰后合，笑至抬手",
+    "events": {},
+    "source_frames_60": [
+      280,
+      656
+    ]
+  },
+  {
+    "name": "cheer_1",
+    "kind": "cheer",
+    "loop": false,
+    "seconds": 5.35,
+    "speed": 0.003329620796498843,
+    "source": "79_69",
+    "description": "兴奋地挺胸、摇摆并张开手臂",
+    "events": {},
+    "source_frames_60": [
+      38,
+      359
+    ]
+  },
+  {
+    "name": "cheer_raise_1",
+    "kind": "cheer",
+    "loop": false,
+    "seconds": 2.183333333333333,
+    "speed": 0.05092360072639758,
+    "source": "14_17",
+    "description": "双臂高举欢呼后弯腰，取自大笑",
+    "events": {},
+    "source_frames_60": [
+      12,
+      143
+    ]
+  },
+  {
+    "name": "cheer_clap_1",
+    "kind": "cheer",
+    "loop": false,
+    "seconds": 1.0166666666666666,
+    "speed": 0.06848125685646739,
+    "source": "143_34",
+    "description": "胸前连续击掌四次，取自小鸡舞",
+    "events": {
+      "clap": 0.23333333333333334
+    },
+    "source_frames_60": [
+      135,
+      196
+    ]
+  },
+  {
+    "name": "kneel_1",
+    "kind": "kneel",
+    "loop": false,
+    "seconds": 3.716666666666667,
+    "speed": 0.05029363145358719,
+    "source": "23_03",
+    "description": "单膝跪下，伸手安慰对方",
+    "events": {},
+    "source_frames_60": [
+      0,
+      223
+    ]
+  },
+  {
+    "name": "kneel_bow_1",
+    "kind": "kneel",
+    "loop": false,
+    "seconds": 3.433333333333333,
+    "speed": -0.013364592983571712,
+    "source": "113_02",
+    "description": "双脚站稳，深深鞠躬后直立",
+    "events": {},
+    "source_frames_60": [
+      0,
+      206
+    ]
+  },
+  {
+    "name": "kneel_pray_1",
+    "kind": "kneel",
+    "loop": false,
+    "seconds": 1.8,
+    "speed": -0.020399650428275393,
+    "source": "144_30",
+    "description": "站立合掌低头，源自拜日式，收拢指尖",
+    "events": {},
+    "source_frames_60": [
+      2345,
+      2453
+    ]
+  },
+  {
+    "name": "kneel_down_1",
+    "kind": "kneel",
+    "loop": false,
+    "seconds": 2.783333333333333,
+    "speed": 0.2403344091047658,
+    "source": "133_01",
+    "description": "行走中屈膝伏地，双手落地",
+    "events": {},
+    "source_frames_60": [
+      160,
+      327
+    ]
+  },
+  {
+    "name": "crawl_1",
+    "kind": "crawl",
+    "loop": true,
+    "seconds": 1.1333333333333333,
+    "speed": 0.2904136359287272,
+    "source": "133_01",
+    "description": "双手和膝盖交替向前爬行",
+    "events": {},
+    "source_frames_60": [
+      343,
+      411
+    ]
+  },
+  {
+    "name": "strike_bat_1",
+    "kind": "strike",
+    "loop": false,
+    "seconds": 3.0166666666666666,
+    "speed": -0.00788388393825513,
+    "source": "124_07",
+    "description": "双手挥动棒球棒击球后收势",
+    "events": {
+      "impact": 1.3333333333333333
+    },
+    "source_frames_60": [
+      91,
+      272
+    ]
+  },
+  {
+    "name": "strike_hammer_1",
+    "kind": "strike",
+    "loop": false,
+    "seconds": 1.4833333333333334,
+    "speed": 0.0074781923493368084,
+    "source": "62_08",
+    "description": "右手连续小幅敲钉，标出首锤",
+    "events": {
+      "impact": 0.25
+    },
+    "source_frames_60": [
+      113,
+      202
+    ]
+  },
+  {
+    "name": "strike_chop_1",
+    "kind": "strike",
+    "loop": false,
+    "seconds": 1.1833333333333333,
+    "speed": 0.017921165622616662,
+    "source": "80_71",
+    "description": "双手举起工具用力劈下",
+    "events": {
+      "impact": 0.7833333333333333
+    },
+    "source_frames_60": [
+      274,
+      345
+    ]
+  },
+  {
+    "name": "strike_punch_1",
+    "kind": "strike",
+    "loop": false,
+    "seconds": 0.9833333333333333,
+    "speed": -0.008741295552677154,
+    "source": "143_23",
+    "description": "左拳迅速前击后回防",
+    "events": {
+      "impact": 0.5333333333333333
+    },
+    "source_frames_60": [
+      81,
+      140
+    ]
+  },
+  {
+    "name": "strike_punch_2",
+    "kind": "strike",
+    "loop": false,
+    "seconds": 1.0166666666666666,
+    "speed": 0.008161031112518617,
+    "source": "143_23",
+    "description": "右拳直击后收回",
+    "events": {
+      "impact": 0.48333333333333334
+    },
+    "source_frames_60": [
+      129,
+      190
+    ]
+  },
+  {
+    "name": "strike_kick_1",
+    "kind": "strike",
+    "loop": false,
+    "seconds": 1.5833333333333333,
+    "speed": 0.025494796938472064,
+    "source": "144_05",
+    "description": "右膝抬起，向前踢出再落下",
+    "events": {
+      "impact": 0.75
+    },
+    "source_frames_60": [
+      134,
+      229
+    ]
+  },
+  {
+    "name": "climb_ladder_1",
+    "kind": "climb",
+    "loop": false,
+    "seconds": 2.2,
+    "speed": 0.19970938497371218,
+    "source": "143_37",
+    "description": "跨上梯子，连续攀登至上方",
+    "events": {},
+    "source_frames_60": [
+      9,
+      141
+    ]
+  },
+  {
+    "name": "climb_ladder_2",
+    "kind": "climb",
+    "loop": false,
+    "seconds": 6.25,
+    "speed": 0.05900205461005103,
+    "source": "13_33",
+    "description": "慢速攀梯，三次蹬伸上升",
+    "events": {},
+    "source_frames_60": [
+      27,
+      402
+    ]
+  },
+  {
+    "name": "climb_down_1",
+    "kind": "climb",
+    "loop": false,
+    "seconds": 2.0166666666666666,
+    "speed": -0.2176230320793964,
+    "source": "143_37",
+    "description": "面朝梯子逐级退下",
+    "events": {},
+    "source_frames_60": [
+      142,
+      263
+    ]
+  },
+  {
+    "name": "climb_rope_1",
+    "kind": "climb",
+    "loop": false,
+    "seconds": 5.5,
+    "speed": 0.06674241317541964,
+    "source": "13_33",
+    "description": "模拟攀绳，按攀梯蹬伸节奏改为双手交替上抓",
+    "events": {},
+    "source_frames_60": [
+      46,
+      376
+    ]
+  },
+  {
+    "name": "climb_hang_1",
+    "kind": "climb",
+    "loop": false,
+    "seconds": 6.45,
+    "speed": -0.02058219241196843,
+    "source": "49_21",
+    "description": "单手悬绳摆荡并转身",
+    "events": {},
+    "source_frames_60": [
+      255,
+      642
+    ]
+  },
+  {
+    "name": "carry_pull_1",
+    "kind": "carry",
+    "loop": false,
+    "seconds": 7.65,
+    "speed": -0.16491878323145595,
+    "source": "81_07",
+    "description": "俯身抓住重物，向后拉动",
+    "events": {},
+    "source_frames_60": [
+      23,
+      482
+    ]
+  },
+  {
+    "name": "carry_push_1",
+    "kind": "carry",
+    "loop": false,
+    "seconds": 6.666666666666667,
+    "speed": 0.21256072040611657,
+    "source": "81_05",
+    "description": "躯干前倾，弓步向前推重物",
+    "events": {},
+    "source_frames_60": [
+      49,
+      449
+    ]
+  },
+  {
+    "name": "carry_drag_1",
+    "kind": "carry",
+    "loop": false,
+    "seconds": 7.866666666666666,
+    "speed": -0.1779527057335548,
+    "source": "81_08",
+    "description": "屈膝抓取，后退拖拽重物",
+    "events": {},
+    "source_frames_60": [
+      60,
+      532
+    ]
+  },
+  {
+    "name": "carry_box_1",
+    "kind": "carry",
+    "loop": false,
+    "seconds": 4.183333333333334,
+    "speed": 0.017663654910009822,
+    "source": "143_11",
+    "description": "俯身抱起箱子，双手搬运后放下",
+    "events": {},
+    "source_frames_60": [
+      63,
+      314
+    ]
+  },
+  {
+    "name": "carry_box_2",
+    "kind": "carry",
+    "loop": false,
+    "seconds": 4.2,
+    "speed": -0.0006885356553596693,
+    "source": "79_25",
+    "description": "双臂托起重箱，扭身移到一旁",
+    "events": {},
+    "source_frames_60": [
+      30,
+      282
+    ]
+  },
+  {
+    "name": "carry_shovel_1",
+    "kind": "carry",
+    "loop": true,
+    "seconds": 1.2333333333333334,
+    "speed": -0.00615726108307956,
+    "source": "79_04",
+    "description": "双手握铲，挖土并扬起",
+    "events": {},
+    "source_frames_60": [
+      273,
+      347
+    ]
+  },
+  {
+    "name": "carry_sweep_1",
+    "kind": "carry",
+    "loop": true,
+    "seconds": 1.6166666666666667,
+    "speed": -0.06678567496454181,
+    "source": "13_23",
+    "description": "双手持扫帚往复清扫",
+    "events": {},
+    "source_frames_60": [
+      150,
+      247
+    ]
+  },
+  {
+    "name": "sit_down_1",
+    "kind": "sit",
+    "loop": false,
+    "seconds": 1.7833333333333334,
+    "speed": -0.13085355976595334,
+    "source": "143_18",
+    "description": "屈膝后坐到椅子上",
+    "events": {},
+    "source_frames_60": [
+      9,
+      116
+    ]
+  },
+  {
+    "name": "sit_chair_1",
+    "kind": "sit",
+    "loop": true,
+    "seconds": 3.0833333333333335,
+    "speed": 0.0015077694763622434,
+    "source": "13_05",
+    "description": "坐在矮凳上，双手托脸略微晃动",
+    "events": {},
+    "source_frames_60": [
+      332,
+      517
+    ]
+  },
+  {
+    "name": "sit_floor_1",
+    "kind": "sit",
+    "loop": true,
+    "seconds": 3.0,
+    "speed": 0.00018276464240315113,
+    "source": "82_05",
+    "description": "坐地，两手向后支撑",
+    "events": {},
+    "source_frames_60": [
+      186,
+      366
+    ]
+  },
+  {
+    "name": "lie_down_1",
+    "kind": "lie",
+    "loop": false,
+    "seconds": 6.666666666666667,
+    "speed": 0.004062463247720682,
+    "source": "111_12",
+    "description": "从坐姿缓慢仰卧，放松双腿",
+    "events": {},
+    "source_frames_60": [
+      360,
+      760
+    ]
+  },
+  {
+    "name": "lie_back_1",
+    "kind": "lie",
+    "loop": true,
+    "seconds": 1.0,
+    "speed": -0.0009042675484414731,
+    "source": "90_18",
+    "description": "躺平仰卧，取自摔倒后静止段",
+    "events": {},
+    "source_frames_60": [
+      105,
+      165
+    ]
+  },
+  {
+    "name": "fall_back_1",
+    "kind": "fall",
+    "loop": false,
+    "seconds": 2.6666666666666665,
+    "speed": 0.012864942187417773,
+    "source": "90_18",
+    "description": "脚下被抽空，仰面摔倒",
+    "events": {
+      "impact": 0.95
+    },
+    "source_frames_60": [
+      6,
+      166
+    ]
+  },
+  {
+    "name": "fall_forward_1",
+    "kind": "fall",
+    "loop": false,
+    "seconds": 3.4166666666666665,
+    "speed": 0.024066864113970545,
+    "source": "90_16",
+    "description": "纵身扑出后面朝下摔倒",
+    "events": {
+      "impact": 1.8666666666666667
+    },
+    "source_frames_60": [
+      114,
+      319
+    ]
+  },
+  {
+    "name": "fall_slip_1",
+    "kind": "fall",
+    "loop": false,
+    "seconds": 3.183333333333333,
+    "speed": 0.3947976256509739,
+    "source": "90_17",
+    "description": "脚下打滑，后仰翻倒",
+    "events": {
+      "impact": 2.033333333333333
+    },
+    "source_frames_60": [
+      93,
+      284
+    ]
+  },
+  {
+    "name": "fall_hit_1",
+    "kind": "fall",
+    "loop": false,
+    "seconds": 1.9166666666666667,
+    "speed": 0.01800818948653079,
+    "source": "90_18",
+    "description": "模拟胸前受击后仰倒地，在滑倒动作上加躯干后坐",
+    "events": {
+      "impact": 0.26666666666666666
+    },
+    "source_frames_60": [
+      13,
+      128
+    ]
+  },
+  {
+    "name": "fall_hit_2",
+    "kind": "fall",
+    "loop": false,
+    "seconds": 3.85,
+    "speed": -0.3401152389807143,
+    "source": "120_15",
+    "description": "遇袭反应替代，取自受惊后踉跄后退",
+    "events": {
+      "impact": 1.0333333333333334
+    },
+    "source_frames_60": [
+      450,
+      681
+    ]
+  },
+  {
+    "name": "getup_prone_1",
+    "kind": "getup",
+    "loop": false,
+    "seconds": 4.266666666666667,
+    "speed": -0.1378341675842671,
+    "source": "140_01",
+    "description": "从俯卧撑地，单膝跪起后站直",
+    "events": {},
+    "source_frames_60": [
+      29,
+      285
+    ]
+  },
+  {
+    "name": "getup_back_1",
+    "kind": "getup",
+    "loop": false,
+    "seconds": 4.766666666666667,
+    "speed": 0.09461078604340159,
+    "source": "140_08",
+    "description": "仰卧后翻身撑起并站稳",
+    "events": {},
+    "source_frames_60": [
+      44,
+      330
+    ]
+  },
+  {
+    "name": "getup_chair_1",
+    "kind": "getup",
+    "loop": false,
+    "seconds": 1.2666666666666666,
+    "speed": 0.15802732001526806,
+    "source": "143_18",
+    "description": "坐姿前倾，蹬地站起",
+    "events": {},
+    "source_frames_60": [
+      106,
+      182
+    ]
+  },
+  {
+    "name": "gesture_wave_1",
+    "kind": "gesture",
+    "loop": false,
+    "seconds": 2.55,
+    "speed": 0.0007723757690020641,
+    "source": "113_27",
+    "description": "抬右手挥手招呼后自然放下",
+    "events": {},
+    "source_frames_60": [
+      0,
+      153
+    ]
+  },
+  {
+    "name": "gesture_salute_1",
+    "kind": "gesture",
+    "loop": false,
+    "seconds": 2.1,
+    "speed": 0.00014562466185913655,
+    "source": "87_03",
+    "description": "立正敬礼，安静站姿上用逆运动学将右手抬到眉侧",
+    "events": {},
+    "source_frames_60": [
+      1,
+      43
+    ],
+    "time_scale": 3
+  },
+  {
+    "name": "gesture_point_1",
+    "kind": "gesture",
+    "loop": false,
+    "seconds": 3.0833333333333335,
+    "speed": -0.04402010395066863,
+    "source": "13_27",
+    "description": "指挥交通，先后伸出双臂指向前方",
+    "events": {},
+    "source_frames_60": [
+      520,
+      705
+    ]
+  },
+  {
+    "name": "gesture_point_2",
+    "kind": "gesture",
+    "loop": false,
+    "seconds": 1.9833333333333334,
+    "speed": 0.01720046747064103,
+    "source": "14_25",
+    "description": "举起右手向斜前上方示意",
+    "events": {},
+    "source_frames_60": [
+      18,
+      137
+    ]
+  },
+  {
+    "name": "gesture_conduct_1",
+    "kind": "gesture",
+    "loop": true,
+    "seconds": 2.183333333333333,
+    "speed": -0.0049697960560265205,
+    "source": "120_04",
+    "description": "乐队指挥，摆动双臂打拍",
+    "events": {},
+    "source_frames_60": [
+      173,
+      304
+    ]
+  },
+  {
+    "name": "gesture_conduct_2",
+    "kind": "gesture",
+    "loop": false,
+    "seconds": 7.033333333333333,
+    "speed": 0.012581654424832663,
+    "source": "120_04",
+    "description": "乐队指挥，高举手臂引入强拍",
+    "events": {},
+    "source_frames_60": [
+      1818,
+      2240
+    ]
+  },
+  {
+    "name": "warmup_stretch_1",
+    "kind": "warmup",
+    "loop": false,
+    "seconds": 2.8833333333333333,
+    "speed": 0.015911418480248206,
+    "source": "143_30",
+    "description": "双臂向上伸展，舒展胸背后放松",
+    "events": {},
+    "source_frames_60": [
+      3,
+      176
+    ]
+  },
+  {
+    "name": "warmup_squat_1",
+    "kind": "warmup",
+    "loop": true,
+    "seconds": 2.1666666666666665,
+    "speed": 0.0004945983658157452,
+    "source": "14_06",
+    "description": "屈膝深蹲后站起，热身循环",
+    "events": {},
+    "source_frames_60": [
+      618,
+      748
+    ]
+  },
+  {
+    "name": "warmup_jacks_1",
+    "kind": "warmup",
+    "loop": false,
+    "seconds": 3.2666666666666666,
+    "speed": -0.002508980498254975,
+    "source": "14_20",
+    "description": "双腿开合、摆臂连续跳跃热身",
+    "events": {},
+    "source_frames_60": [
+      14,
+      210
+    ]
+  }
+]
